@@ -1,0 +1,30 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f4f7f9; 
+    color: #333; 
+    margin: 0; 
+    line-height: 1.6; 
+}
+
+#contenedor-compras {
+  display: flex;
+  flex-wrap: wrap;   /* permite que los productos se acomoden en varias filas */
+  gap: 20px;         /* espacio entre productos */
+  justify-content: center; /* centra en horizontal */
+  padding: 20px;
+}
+
+.div-producto-css {
+    justify-self: unset;
+}
+
+.add-to-cart-btn {
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+#titulo-pagina {
+    text-align: center;
+}

@@ -1,0 +1,36 @@
+{
+  "ciudades": [
+    {
+      "ciudad": "Nueva York",
+      "temperatura": "64.4°F",
+      "icono": "https://cdn-icons-png.flaticon.com/512/1163/1163624.png",
+      "descripcion": "Parcialmente nublado",
+      "humedad": "65%",
+      "viento": "15 km/h"
+    },
+    {
+      "ciudad": "París",
+      "temperatura": "12°C",
+      "icono": "https://cdn-icons-png.flaticon.com/512/1163/1163657.png",
+      "descripcion": "Lluvia ligera",
+      "humedad": "80%",
+      "viento": "10 km/h"
+    },
+    {
+      "ciudad": "Tokio",
+      "temperatura": "25°C",
+      "icono": "https://cdn-icons-png.flaticon.com/512/869/869869.png",
+      "descripcion": "Soleado",
+      "humedad": "40%",
+      "viento": "20 km/h"
+    },
+    {
+      "ciudad": "Sídney",
+      "temperatura": "22°C",
+      "icono": "https://cdn-icons-png.flaticon.com/512/1146/1146869.png",
+      "descripcion": "Nublado",
+      "humedad": "50%",
+      "viento": "12 km/h"
+    }
+  ]
+}
